@@ -1,16 +1,16 @@
 import "@/styles/globals.css";
 import type { AppProps } from "next/app";
 import { PrivyProvider } from "@privy-io/react-auth";
-import { sepolia, polygonAmoy } from "viem/chains";
+import {baseSepolia} from "viem/chains";
 import { ToastContainer } from "react-toastify";
 
 export default function App({ Component, pageProps }: AppProps) {
   return (
     <>
       <PrivyProvider
-        appId="clw95bhbz05cbua5qmnnx60zo" //Use your own appId from https://dashboard.privy.io/
+        appId="cmdt9ls6r003pl70bj0eo5b44" //Use your own appId from https://dashboard.privy.io/
         config={{
-          supportedChains: [sepolia, polygonAmoy], // <-- Add your supported chains here
+          supportedChains: [baseSepolia], // <-- Add your supported chains here
           embeddedWallets: {
             createOnLogin: "users-without-wallets",
             noPromptOnSignature: true,
